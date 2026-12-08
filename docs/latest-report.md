@@ -7,14 +7,16 @@
 | Stage | Result |
 |-------|--------|
 | Catalog | 102159 open markets (polymarket 2159, kalshi 100000) |
-| FMCC relevance | 14 watch · 1 review · 149 excluded |
+| FMCC relevance | 14 watch · 1 review · 133 excluded |
 | Activity | 15 markets, 30-day window |
-| Anomaly leads | **1 high** · 0 medium events |
+| Anomaly leads | **2 high** · 0 medium events |
 
 ## Top leads
 
-- **5.99 [high]** [Will the 30-year Mortgage Rate hit __ in 2026?](https://polymarket.com/event/will-the-30-year-mortgage-rate-hit-in-2026) · 3/11 markets  
-  Will the U.S. 30-year Fixed-Rate Mortgage hit 7.00% (LOW) by December 31, 2026? — Abrupt price jump 0.265 (≥0.1, 9.9σ); Large net move 0.504 (≥0.25)
+- **6.26 [high]** [Which companies IPO before 2028?](https://polymarket.com/event/which-companies-ipo-before-2028) · 1/2 markets  
+  Will Fannie Mae IPO before 2028? — Abrupt price jump 0.44 (≥0.1); Large net move 0.44 (≥0.25)
+- **6.04 [high]** [Will the 30-year Mortgage Rate hit __ in 2026?](https://polymarket.com/event/will-the-30-year-mortgage-rate-hit-in-2026) · 3/11 markets  
+  Will the U.S. 30-year Fixed-Rate Mortgage hit 7.00% (LOW) by December 31, 2026? — Abrupt price jump 0.265 (≥0.1, 9.9σ); Large net move 0.516 (≥0.25)
 
 ## Full reports
 
