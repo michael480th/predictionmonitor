@@ -6,8 +6,8 @@
 
 | Stage | Result |
 |-------|--------|
-| Catalog | 102158 open markets (polymarket 2158, kalshi 100000) |
-| FMCC relevance | 14 watch · 1 review · 126 excluded |
+| Catalog | 102159 open markets (polymarket 2159, kalshi 100000) |
+| FMCC relevance | 14 watch · 1 review · 132 excluded |
 | Activity | 15 markets, 30-day window |
 | Anomaly leads | **0 high** · 0 medium events |
 
